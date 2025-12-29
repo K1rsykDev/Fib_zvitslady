@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='160' height='80' viewBox='0 0 160 80'>
+    <defs>
+      <linearGradient id='bullpup-shotgun-grad' x1='0%' y1='0%' x2='100%' y2='100%'>
+        <stop offset='0%' stop-color='#839192' stop-opacity='0.85'/>
+        <stop offset='100%' stop-color='#839192' stop-opacity='0.35'/>
+      </linearGradient>
+    </defs>
+    <rect x='6' y='14' width='148' height='52' rx='12' fill='url(#bullpup-shotgun-grad)' stroke='#839192' stroke-width='2' opacity='0.9'/>
+    <rect x='18' y='26' width='48' height='28' rx='8' fill='#111' opacity='0.65'/>
+    <circle cx='42' cy='40' r='10' fill='#f4f6f7'/>
+    <circle cx='42' cy='40' r='6' fill='#839192'/>
+    <text x='78' y='46' font-family='"Segoe UI", Arial' font-size='20' font-weight='700' fill='#fefefe' opacity='0.95'>BS</text>
+    </svg>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIB — Звіт складу</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">FIB</div>
+      <div>
+        <h1>Фракція FIB — звіт складу</h1>
+        <p>Видача предметів зі складу з підтвердженням та історією</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="ghost" id="historyToggle">📜 Історія</button>
+      <button class="primary" id="openPreview">👁️ Попередній перегляд</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <h2>Дані гравця</h2>
+      <div class="grid two-col" id="playerForm">
+        <label class="field">
+          <span>Нік у грі</span>
+          <input type="text" id="nickname" placeholder="Agent_Smith" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Static (#12345)</span>
+          <input type="text" id="static" placeholder="#12345" autocomplete="off">
+        </label>
+        <label class="field full">
+          <span>Discord webhook (для відправки Embed)</span>
+          <input type="url" id="webhook" placeholder="https://discord.com/api/webhooks/...">
+          <small>Якщо поле пусте — звіт збережеься лише локально.</small>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <header class="card-header">
+        <h2>Обрати розділ та предмети</h2>
+        <div class="section-tabs" id="categoryTabs"></div>
+      </header>
+      <div id="itemsContainer" class="item-grid"></div>
+    </section>
+
+    <section class="card summary-card">
+      <div class="summary-header">
+        <div>
+          <h2>Поточний звіт</h2>
+          <p>Автоматичний підрахунок по предметах</p>
+        </div>
+        <div class="summary-total" id="totalUnits">0 од.</div>
+      </div>
+      <div class="summary-row">
+        <div>
+          <div class="summary-label">Кількість предметів</div>
+          <div class="summary-value" id="totalItems">0</div>
+        </div>
+        <div>
+          <div class="summary-label">Матеріалів (од.)</div>
+          <div class="summary-value" id="materialTotal">0</div>
+        </div>
+      </div>
+      <div class="summary-list" id="selectedItems">
+        <p class="muted">Немає обраних предметів</p>
+      </div>
+      <div class="actions">
+        <button class="secondary" id="resetForm">Скинути</button>
+        <button class="primary" id="submitReport">Відправити</button>
+      </div>
+    </section>
+
+    <section class="card" id="historyPanel" hidden>
+      <div class="card-header">
+        <div>
+          <h2>Історія звітів</h2>
+          <p>Зберігається останні 50 записів у вашому браузері</p>
+        </div>
+        <div class="history-actions">
+          <button class="ghost" id="exportCsv">⬇️ Експорт CSV</button>
+          <button class="ghost" id="exportPdf">🖨️ Експорт PDF</button>
+        </div>
+      </div>
+      <div class="filters">
+        <label>Пошук
+          <input type="search" id="historySearch" placeholder="Гравець або Static">
+        </label>
+        <label>Від дати
+          <input type="date" id="historyFrom">
+        </label>
+        <label>До дати
+          <input type="date" id="historyTo">
+        </label>
+      </div>
+      <div class="stats" id="historyStats"></div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="previewModal" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-body">
+      <header>
+        <h3>Попередній перегляд звіту</h3>
+        <button class="icon" data-close="previewModal">✖️</button>
+      </header>
+      <div id="previewContent"></div>
+      <footer>
+        <button class="secondary" data-close="previewModal">Назад</button>
+        <button class="primary" id="confirmSend">Підтвердити та відправити</button>
+      </footer>
+    </div>
+  </div>
+
+  <div class="modal" id="detailsModal" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-body">
+      <header>
+        <h3>Деталі звіту</h3>
+        <button class="icon" data-close="detailsModal">✖️</button>
+      </header>
+      <div id="detailsContent"></div>
+      <footer>
+        <button class="secondary" data-close="detailsModal">Закрити</button>
+      </footer>
+    </div>
+  </div>
+
+  <template id="historyCardTemplate">
+    <article class="history-card">
+      <div class="history-meta">
+        <div class="history-title"></div>
+        <div class="history-date"></div>
+        <div class="history-total"></div>
+      </div>
+      <div class="history-actions">
+        <button class="ghost view">👁️</button>
+        <button class="ghost delete">🗑️</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

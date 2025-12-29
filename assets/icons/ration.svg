@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="180" viewBox="0 0 140 180" fill="none">
+  <defs>
+    <linearGradient id="rationGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c2a46f"/>
+      <stop offset="100%" stop-color="#9a7b4d"/>
+    </linearGradient>
+  </defs>
+  <path d="M30 14h80l10 22v104l-10 22H30L20 140V36z" fill="url(#rationGrad)" stroke="#7b613a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 40h76" stroke="#7b613a" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M32 132h76" stroke="#7b613a" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="42" y="74" width="56" height="40" rx="6" fill="#f5e9d4" stroke="#7b613a" stroke-width="3"/>
+  <text x="70" y="100" text-anchor="middle" font-family="'Inter','Segoe UI',Arial" font-weight="800" font-size="18" fill="#6f5734">XMRE</text>
+</svg>
