@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="110" viewBox="0 0 150 110" fill="none">
+  <defs>
+    <linearGradient id="kitGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d6b4d"/>
+      <stop offset="100%" stop-color="#115235"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="16" width="130" height="78" rx="14" fill="url(#kitGrad)" stroke="#0c3825" stroke-width="4"/>
+  <rect x="26" y="32" width="98" height="46" rx="10" fill="#1b6046" stroke="#0c3825" stroke-width="3"/>
+  <path d="M74 40h12v12h12v12H86v12H74V64H62V52h12z" fill="#f3f9f3"/>
+  <rect x="24" y="44" width="6" height="22" rx="3" fill="#0c3825"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="170" viewBox="0 0 140 170" fill="none">
+  <defs>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f4f8"/>
+      <stop offset="100%" stop-color="#d6dde6"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 22h60l16 22v94c0 6.6-5.4 12-12 12H36c-6.6 0-12-5.4-12-12V44z" fill="url(#shirt)" stroke="#9aa7b8" stroke-width="4"/>
+  <path d="M56 22l-8 18v14h44V40l-8-18" fill="#e3e9f0"/>
+  <rect x="56" y="46" width="28" height="86" rx="6" fill="#cbd5df" stroke="#9aa7b8" stroke-width="3"/>
+  <rect x="44" y="44" width="12" height="30" rx="4" fill="#aab7c7"/>
+  <rect x="84" y="44" width="12" height="30" rx="4" fill="#aab7c7"/>
+  <rect x="64" y="52" width="12" height="40" rx="4" fill="#204c6f"/>
+  <rect x="62" y="96" width="16" height="10" rx="3" fill="#2f3c4a"/>
+</svg>

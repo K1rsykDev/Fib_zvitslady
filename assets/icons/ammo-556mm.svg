@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="110" viewBox="0 0 160 110" fill="none">
+  <rect x="8" y="26" width="144" height="64" rx="10" fill="#c79b63" stroke="#a67c46" stroke-width="3"/>
+  <rect x="8" y="18" width="144" height="12" rx="6" fill="#38a3ff"/>
+  <rect x="8" y="14" width="144" height="6" rx="3" fill="#1d7fd1"/>
+  <rect x="8" y="90" width="144" height="6" rx="3" fill="#1d7fd1"/>
+  <rect x="118" y="34" width="24" height="48" rx="3" fill="#0e1b28" opacity=".12"/>
+  <text x="20" y="68" font-family="'Inter', 'Segoe UI', Arial" font-weight="700" font-size="20" fill="#0f1a24">5.56mm</text>
+  <text x="20" y="84" font-family="'Inter', 'Segoe UI', Arial" font-size="12" fill="#0f1a24">Ammunition</text>
+  <path d="M98 48h26l-12-10h-14c-4 0-8 3-8 7v12c0 4 4 7 8 7h14l12-10H98z" fill="#0f1a24" opacity=".7"/>
+</svg>
